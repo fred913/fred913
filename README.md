@@ -4,9 +4,7 @@
 
 Hey there! I'm a 18-year-old developer from Hangzhou, China, currently studying at Hangzhou Electronics & Information Vocational School. I've been coding for a while now, and what started as a hobby has become my biggest passion.
 
-I'm a newbie braincoer at BrainCo, exploring brain-computer interfaces and neuroscience.
-
-**Organization affiliation:** BrainCo
+A newbie braincoer.
 
 ### What I'm Into
 - **Open Source**: I love contributing to projects and collaborating with developers worldwide
